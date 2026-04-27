@@ -1,0 +1,138 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:webrtc-audio-processing1:webrtc-audio-processing1:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "abseil-cpp-devel",
+      "gcc",
+      "gcc-c++",
+      "meson"
+    ],
+    "Requires": [
+      "webrtc-audio-processing1(x86-64) = 1.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/webrtc-audio-processing1@1.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c5a93e5e38b75d6dc9f898ffc2d4680fa7fd47eec2f830ceb0e1d898952773b2",
+  "metadata_format": 2,
+  "package_dir": "webrtc-audio-processing1",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/webrtc-audio-processing1.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "webrtc-audio-processing-1.3.tar.xz",
+        "gost12": "b972054ba09337ab48485c53381daf24ad54d4c7e8ec14b23fc28b30ff8d0009",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "webrtc-audio-processing-1.3.tar.xz",
+        "remote_url": "http://freedesktop.org/software/pulseaudio/webrtc-audio-processing/webrtc-audio-processing-1.3.tar.xz",
+        "sha256": "2365e93e778d7b61b5d6e02d21c47d97222e9c7deff9e1d0838ad6ec2e86f1b9",
+        "size": 655672,
+        "token": "http://freedesktop.org/software/pulseaudio/webrtc-audio-processing/webrtc-audio-processing-1.3.tar.xz",
+        "wanted": "webrtc-audio-processing-1.3.tar.xz"
+      },
+      {
+        "dst_name": "arches.patch",
+        "gost12": "331fd3f37c0374f82479d3c17022b5f29b5b451191463c13c0b0411c6dc9911b",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "arches.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/arches.patch",
+        "sha256": "a1269340acec8296fec811996381c7710f06255b1b8f35f58437afbc3e65cee8",
+        "size": 2876,
+        "token": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/arches.patch",
+        "wanted": "arches.patch"
+      },
+      {
+        "dst_name": "65f002e.patch",
+        "gost12": "f1fa49a29146de06cda391a3cfc0ee76c8ce42ed67e2db2d608537f5e9308e4a",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "65f002e.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/65f002e.patch",
+        "sha256": "70cd441f6f53774bd498a4048929934bfe9e50cd034dbaa003824a079d1ce43a",
+        "size": 14115,
+        "token": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/65f002e.patch",
+        "wanted": "65f002e.patch"
+      },
+      {
+        "dst_name": "webrtc-audio-processing-1.3-gcc15.patch",
+        "gost12": "db9b1c4e57550a7241dfb316c4aea4959b6138a447585d03bda0c438d9c2c26b",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "webrtc-audio-processing-1.3-gcc15.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/webrtc-audio-processing-1.3-gcc15.patch",
+        "sha256": "6fc86deae2091994261cbc4fcca65b98f550817ad59309c3b152fdcf931f9cb2",
+        "size": 569,
+        "token": "https://src.fedoraproject.org/rpms/webrtc-audio-processing1/raw/rawhide/f/webrtc-audio-processing-1.3-gcc15.patch",
+        "wanted": "webrtc-audio-processing-1.3-gcc15.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 1,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3-1",
+    "gost12": "141b8692cd31ea57f64f399ed56810cb08c4565a988f356660a13acf108c4e37",
+    "license": "BSD-3-Clause",
+    "name_tag": "webrtc-audio-processing1",
+    "preprocessed_sha256": "4d971a38a74435ae5bbb8b5b218f12fbfd5f54eb919aceff72f414211195d09c",
+    "release": "1",
+    "sha256": "e5b7ea18bf223dc12c5409e522c8a8bfd56a0c51e1b884e9bd631212e72cffc8",
+    "summary": "Echo cancellation library",
+    "url": "http://www.freedesktop.org/software/pulseaudio/webrtc-audio-processing/",
+    "version": "1.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "freedesktop.org",
+      "src.fedoraproject.org",
+      "www.freedesktop.org"
+    ]
+  }
+}
